@@ -1,6 +1,7 @@
 # MediSlot Clinic Appointment Booking System
 
-**Student ID:** `24DCE055` · **Course:** ITUE301 — Advanced Web Development Frameworks (Set B)
+**Student ID:** `24DCE055` · **Course:** ITUE301 — Advanced Web Development Frameworks (Set B)  
+**GitHub Repository:** `https://github.com/Dhrumi12/itue301-exam-24DCE055-B` · **Implementation Commit SHA:** `c250a1bb4a0e96b562e8b8c0979049b9215a5b87`
 
 MediSlot is a full-stack clinic appointment booking platform built with React (Vite), Express.js, and MongoDB (Mongoose). Patients can register, sign in, view live fee calculations, book in-person or video consultations without double-booking, filter appointments, and cancel bookings. Doctors have a lazy-loaded Doctor Panel, availability toggling with cache invalidation, and forward-only appointment status progression.
 
